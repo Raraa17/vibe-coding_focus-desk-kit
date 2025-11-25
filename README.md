@@ -1,73 +1,51 @@
-# Welcome to your Lovable project
-
-## Project info
-
-**URL**: https://lovable.dev/projects/26baae3e-e676-4dd4-a3fb-642f86fbca59
-
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/26baae3e-e676-4dd4-a3fb-642f86fbca59) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Focus Dev Kit
+Focus Dev Kit adalah aplikasi web berbasis Vite + Node.js untuk membantu mengelola dan melacak tugas secara terorganisir. Aplikasi ini menyediakan fitur pencatatan tugas lengkap dengan prioritas, progress, dan upload file sehingga semua keperluan tugas terkumpul di satu tempat.
+## 1 Problem Statement
+Banyak pengguna kesulitan mengatur tugas karena:
+ -Sering lupa deadline
+ -File terkait tugas tercecer di berbagai folder
+ -Tidak tahu prioritas tugas
+ -Tidak ada pemantauan status pekerjaan
+ -Tools yang ada terlalu kompleks atau tidak praktis
+Focus Dev Kit memberikan solusi sederhana namun lengkap untuk mengatur tugas sehari-hari.
+## 2 Solution Overview
+Aplikasi ini membantu pengguna:
+✔ Menambahkan tugas lengkap dengan detail
+✔ Mengupload file pendukung (PDF, gambar, dokumen)
+✔ Menentukan prioritas tugas
+✔ Menentukan status tugas (To Do / On Progress / Done)
+✔ Melihat seluruh task di interface yang ringkas
+✔ Mengedit atau menghapus data tugas
+Aplikasi ini cocok untuk mahasiswa, pekerja, dan pengguna umum yang ingin lebih produktif.
+## 3 Tech Stack & Fitur Utama
+# Tech Stack
+1 Vite
+2 Node.js + npm
+3 HTML, CSS, JavaScript
+# Fitur Utama
+➕ Add Task
+✏️ Edit Task
+❌ Delete Task
+📅 Deadline
+🏷️ Prioritas (High / Medium / Low)
+🔄 Status (To Do / On Progress / Done)
+📂 Upload File Terkait (PDF, gambar, dll)
+📥 Preview / Download file
+💾 Penyimpanan data (local atau backend — sesuai implementasi kamu)
+## 4 Setup Instructions
+1 Clone Repository
+```
+git clone https://github.com/Raraa17/vibe-coding_focus-desk-kit.git
+```
+2 Masuk ke folder project
+```
+cd vibe-coding_focus-desk-kit
+```
+3 Install dependency dan jalankan
+```
+npm install
 npm run dev
 ```
+## 5 Status Project
+Project sudah berjalan dengan baik dan fitur utama seperti add/edit/delete task, upload file, dan task status sudah berfungsi. Saat ini backend masih mengalami beberapa kendala kecil, namun tidak mengganggu jalannya aplikasi — dan sebagian besar fitur frontend sudah dapat digunakan secara normal.
 
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/26baae3e-e676-4dd4-a3fb-642f86fbca59) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
