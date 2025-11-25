@@ -18,11 +18,11 @@ Aplikasi ini membantu pengguna:
 ✔ Mengedit atau menghapus data tugas
 Aplikasi ini cocok untuk mahasiswa, pekerja, dan pengguna umum yang ingin lebih produktif.
 ## 3 Tech Stack & Fitur Utama
-# Tech Stack
+### Tech Stack
 1 Vite
 2 Node.js + npm
 3 HTML, CSS, JavaScript
-# Fitur Utama
+### Fitur Utama
 ➕ Add Task
 ✏️ Edit Task
 ❌ Delete Task
